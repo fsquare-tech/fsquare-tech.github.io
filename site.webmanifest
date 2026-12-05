@@ -1,0 +1,10 @@
+{
+  "name": "F Square Tech",
+  "short_name": "FSquare",
+  "description": "Workflow automation & AI agents: n8n, Make, Zapier.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#080808",
+  "theme_color": "#FF8500",
+  "icons": [{ "src": "assets/img/favicon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}

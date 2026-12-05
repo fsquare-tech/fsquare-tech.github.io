@@ -1,0 +1,39 @@
+# F Square Tech
+
+> F Square Tech is a workflow automation and AI agent studio founded by Jesuferanmi Adeleye. It builds n8n, Make.com and Zapier automations, CRM and app integrations, AI agents with retrieval-augmented generation (RAG), website and WhatsApp chatbots, and AI voice agents for businesses worldwide.
+
+## Key facts
+- Founder: Jesuferanmi Adeleye
+- Platforms: n8n, Make.com, Zapier; models from OpenAI, Anthropic and Google; Pinecone, Supabase and Redis for retrieval and memory
+- Contact: fsquaretech01@gmail.com, WhatsApp and phone +234 810 844 6258
+- Engagements: Quick Win, Growth System, AI Agent Build, Automation Partner, each scoped after a call
+
+## Pages
+- [Home](https://fsquaretech.github.io/)
+- [About](https://fsquaretech.github.io/about.html)
+- [Services](https://fsquaretech.github.io/services.html)
+- [Case studies and blueprints](https://fsquaretech.github.io/work.html)
+- [Blog](https://fsquaretech.github.io/blog.html)
+- [Contact and booking](https://fsquaretech.github.io/contact.html)
+
+## Articles
+- [n8n vs Make vs Zapier: How to Choose Without Regretting It](https://fsquaretech.github.io/blog/n8n-vs-make-vs-zapier.html): A practical comparison of n8n, Make and Zapier based on complexity, cost at volume, AI needs and who will maintain the workflow.
+- [The 7 Business Tasks Worth Automating First](https://fsquaretech.github.io/blog/what-to-automate-first.html): Seven repetitive tasks that usually give small businesses the quickest return from automation, and how to approach each one.
+- [Is This Process Worth Automating? A 5-Minute Test](https://fsquaretech.github.io/blog/is-this-process-worth-automating.html): A simple way to work out whether a business process is ready for automation, including the time-saved calculation and warning signs.
+- [What Is RAG? A Plain-English Guide for Business Owners](https://fsquaretech.github.io/blog/what-is-rag.html): Retrieval-augmented generation explained without jargon: how it works, when your business needs it and what makes it reliable.
+- [AI Agent, Chatbot or Automation: Which One Do You Need?](https://fsquaretech.github.io/blog/ai-agent-vs-chatbot-vs-automation.html): The practical difference between automations, chatbots and AI agents, with examples of when each is the right tool.
+- [How to Build a WhatsApp AI Assistant Customers Actually Like](https://fsquaretech.github.io/blog/whatsapp-ai-assistant-guide.html): What a useful WhatsApp AI assistant needs: clear scope, approved knowledge, human handover, opt-in and careful testing.
+- [Speed to Lead: How to Reply to Every Enquiry in Minutes](https://fsquaretech.github.io/blog/speed-to-lead-automation.html): Why response time matters for inbound leads and how to automate capture, qualification, routing and follow-up.
+- [Why Automations Break and How to Build Ones That Last](https://fsquaretech.github.io/blog/why-automations-break.html): The common reasons workflows fail in production, and practical patterns for retries, validation, alerts and recovery.
+- [Human in the Loop: Where AI Should Stop and People Should Start](https://fsquaretech.github.io/blog/human-in-the-loop.html): How to decide which AI decisions need human approval, and how to design review steps that do not slow the business down.
+- [How to Keep CRM Data Clean with Automation](https://fsquaretech.github.io/blog/clean-crm-data-automation.html): Practical ways to prevent duplicates, standardise fields, enrich records and keep your CRM trustworthy.
+- [A Client Onboarding Automation Blueprint](https://fsquaretech.github.io/blog/client-onboarding-automation.html): A step-by-step blueprint for automating client onboarding, from signed contract to kickoff, while keeping the experience personal.
+- [How to Automate Invoices Without Losing Control](https://fsquaretech.github.io/blog/automate-invoices-safely.html): A safe approach to invoice automation with validation, approval limits, audit trails and payment reminders.
+- [AI Voice Agents: What They Do Well and Where They Fall Short](https://fsquaretech.github.io/blog/ai-voice-agents-guide.html): An honest guide to AI voice agents for business, including strong use cases, limitations, compliance and testing.
+- [Should You Self-Host n8n? A Practical Decision Guide](https://fsquaretech.github.io/blog/self-hosting-n8n.html): When self-hosting n8n makes sense, what it takes to run safely, and when n8n Cloud is the better choice.
+- [How to Write Prompts for AI That Runs in Production](https://fsquaretech.github.io/blog/writing-prompts-for-production-ai.html): A practical structure for reliable AI prompts in automated workflows, including constraints, structured output and testing.
+- [Moving from Zapier to Make or n8n: A Migration Checklist](https://fsquaretech.github.io/blog/migrating-from-zapier.html): How to plan a safe automation migration, including inventory, rebuilding, parallel testing and cutover.
+- [Webhooks Explained for Non-Developers](https://fsquaretech.github.io/blog/webhooks-explained.html): What webhooks are, how they differ from polling and what to check before using them in your business automations.
+- [How to Replace the Monday Morning Spreadsheet](https://fsquaretech.github.io/blog/automated-reporting.html): A step-by-step approach to automated business reporting, from defining metrics to AI summaries and anomaly alerts.
+- [Data Privacy in Automation: A Practical Checklist](https://fsquaretech.github.io/blog/data-privacy-in-automation.html): How to protect customer data in automated workflows and AI systems with access control, minimisation, vendor checks and retention rules.
+- [How to Brief an Automation Expert and Get an Accurate Scope](https://fsquaretech.github.io/blog/how-to-brief-an-automation-expert.html): What to prepare before hiring an automation specialist, including a simple brief template and questions to ask.
